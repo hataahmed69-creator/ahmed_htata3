@@ -1,0 +1,5 @@
+node_modules/
+dist/
+cpp/main.exe
+.env
+
